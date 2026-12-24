@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emberfall Vale — an open-world adventure</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="wrap">
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="hud">
+  <div id="bars"><div id="hpbar"><div id="hpfill"></div><span id="hptext"></span></div>
+  <div id="xpbar"><div id="xpfill"></div><span id="xptext"></span></div></div>
+  <div id="quest"></div>
+  <div id="inv"></div>
+  <div id="clock"></div>
+  <canvas id="minimap" width="180" height="180"></canvas>
+  <div id="toast"></div>
+  <div id="dialog" class="hidden"><div id="dname"></div><div id="dtext"></div><div id="dhint">E / click — continue</div></div>
+  <div id="title">
+    <h1>EMBERFALL VALE</h1>
+    <p class="sub">The ember fell. The vale remembers. You carry the last spark.</p>
+    <p class="keys">WASD move &nbsp;·&nbsp; Mouse aim &nbsp;·&nbsp; Click / Space attack<br>
+    E talk &amp; gather &nbsp;·&nbsp; Shift sprint &nbsp;·&nbsp; M world map &nbsp;·&nbsp; Q drink tonic</p>
+    <button id="start">Begin the journey</button>
+    <p class="foot">A complete open world in one page: 6 regions, 5 quests, day &amp; night, no downloads.</p>
+  </div>
+  <div id="endscreen" class="hidden"></div>
+</div></div>
+<script src="js/world.js"></script>
+<script src="js/entities.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body></html>
